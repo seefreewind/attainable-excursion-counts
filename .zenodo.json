@@ -1,0 +1,29 @@
+{
+  "title": "Code and numerical data for Attainable excursion counts under asymmetric rate bounds with an application to sonic transitions",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Qiu, Ling",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Xu, Sisi",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University",
+      "orcid": "0009-0003-2348-0588"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "description": "Algorithms for computing attainable excursion counts and limiting thresholds with strict resets and asymmetric rate bounds. The archive includes independent elimination checks, 48 numerical tube-flow records and six reference tables. The software is licensed under MIT. The CSV and NPZ numerical data are licensed separately under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+  "keywords": [
+    "excursion counts",
+    "interval observations",
+    "asymmetric rate bounds",
+    "thresholds",
+    "sonic transitions"
+  ]
+}

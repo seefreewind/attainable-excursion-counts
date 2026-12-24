@@ -1,0 +1,10 @@
+Fixed datasets: 48 Phase111 inputs, two spacings, four methods, all 384 rows
+of Phase112 replay.csv. No screening. Compare both extrema and reverse order.
+Reproduce 4096 analytic ties grid and 1000 short cases with reverse oracle.
+Exercise plateaus, zero rates, infeasible data, equality and adjacent inputs.
+Fast integer enclosure filter at scales 2^96 and 2^116. Never round an input,
+escalate range failures and unresolved decisions to exact Fraction arithmetic.
+Runtime comparison = identical resident (l,u,p,q) to (m,M), including type
+checks, scale conversion, escalation, excluding preparation, IO and validation.
+One complete timed reference run, median of five timed adaptive runs per row.
+Record aggregate ratios and per-case ratios. No claim of total solver speedup.

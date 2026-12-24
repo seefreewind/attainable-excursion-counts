@@ -1,0 +1,9 @@
+metric,total
+closed,11327
+empty,21138
+feasible,13716
+infeasible,3780
+multi_count,6542
+open,22399
+three_or_more_counts,624
+zero_rate,10444

@@ -1,0 +1,7 @@
+.DS_Store
+._*
+__pycache__/
+.pytest_cache/
+tmp/
+*.pyc
+phase124/figures/

@@ -1,0 +1,14 @@
+Lock before execution. R:24 and P:8 new draws in Phase107 ranges.
+L:16 new stratified release values near S3 with same 7 inputs and period;
+targeted sensitivity, not independent population evidence. No filtering.
+b=12 primary, b=10 secondary, a=.005. Phase110 midpoint-only (old rates).
+Baseline no extra knots. Band: select iff [l_i-q_i,u_i+p_i] contains
+either threshold inclusively. Full: all midpoints. Compare BOTH extrema.
+Stop on missed endpoint/midpoint or derivative probes or nesting failure.
+Keep any selective/full disagreements. Check reverse-time counts.
+Per case and b: common C++ solver/packet and binary read three times,
+median wall time. NumPy screen, midpoint construction and spectrum on
+resident arrays, one warm-up per method, six balanced permutations,
+median wall time per method. Exclude validation, compilation and CSV.
+Aggregate speed ratio = sum full medians / sum selective medians.
+Also report ratio adding common medians to both totals (estimated).
